@@ -25,6 +25,7 @@ Alle site-instellingen staan in `src/site.config.ts`:
   `YOUR_FORM_ID` staat, versturen de formulieren niets.
 - `community.whatsapp` en `community.discord`: uitnodigingslinks. Zodra ze ingevuld
   zijn, verschijnen ze op de aanmeldpagina.
+- `PARTNERS`: de deelnemende muziekscholen (tekst, links en logo) voor de partnerpagina en de homepage.
 - `INSTRUMENT_GROUPS`: de instrumentenlijst van het aanmeldformulier.
 
 De publieke URL staat ook in `astro.config.mjs` (`site`), `public/robots.txt` en
@@ -43,6 +44,7 @@ src/
 │   ├── meespelen.astro
 │   ├── aanmelden.astro   # doorstart 2026 + aanmeldformulier
 │   ├── workshops.astro
+│   ├── partners.astro    # deelnemende muziekscholen
 │   ├── contact.astro
 │   └── blog/             # index + markdown posts
 ├── site.config.ts
@@ -51,6 +53,7 @@ public/
 ├── og-image.png          # social sharing afbeelding (1200x630)
 ├── apple-touch-icon.png
 ├── favicon.svg / favicon.ico
+├── partners/             # logo's van de muziekscholen
 └── robots.txt
 ```
 

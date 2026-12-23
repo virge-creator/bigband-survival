@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { PARTNERS } from '../site.config';
 const baseRaw = import.meta.env.BASE_URL;
 const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
 ---
@@ -140,6 +141,26 @@ const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
           <p class="text-gray-600">Alle niveaus welkom, van beginner tot gevorderd</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="pb-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Deze muziekscholen doen mee</h2>
+        <a href={`${base}partners/`} class="font-medium text-midnight underline underline-offset-4 decoration-brass hover:decoration-2">Meer over onze partners</a>
+      </div>
+      <ul class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {PARTNERS.map((partner) => (
+          <li>
+            <a href={`${base}partners/#${partner.id}`} class="card h-full flex flex-col items-center justify-center gap-5 p-6 sm:p-8 text-center">
+              <img src={`${base}${partner.logo}`} alt={partner.name} width={partner.logoWidth} height={partner.logoHeight} loading="lazy" class="w-full max-w-40 h-24 object-contain" />
+              <span class="text-sm text-gray-600">{partner.place}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 

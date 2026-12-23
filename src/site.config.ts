@@ -82,3 +82,83 @@ export const INSTRUMENT_GROUPS = [
     ],
   },
 ] as const;
+
+/** Music schools that take part. Logos live in public/partners/. */
+export const PARTNERS = [
+  {
+    id: 'cultuurperron',
+    name: 'CultuurPerron',
+    place: 'Thorn',
+    url: 'https://www.cultuurperron.nl/',
+    lessonsUrl: 'https://www.cultuurperron.nl/muziekles',
+    logo: 'partners/cultuurperron.svg',
+    logoWidth: 181,
+    logoHeight: 149,
+    intro:
+      'CultuurPerron verzorgt muziekonderwijs en cultuurprojecten in een werkgebied van Peel en Maas tot aan Sittard-Geleen. De naam staat voor een perron waar je op verschillende plekken in- en uitstapt: voor een kort project of voor een jarenlange muzikale reis.',
+    highlights: [
+      'Les in onder andere blaasmuziek, slagwerk, (bas)gitaar, viool en piano',
+      'CP-TalentOrkest: projecten voor beginners',
+      'Bigband Survival is de doorstart van de CP-Bigband, de bigband voor gevorderden van CultuurPerron',
+    ],
+    address: 'Wijngaard 8, 6017 AG Thorn',
+    addressNote: 'Bezoek alleen op afspraak',
+  },
+  {
+    id: 'rick',
+    name: 'RICK',
+    place: 'Weert',
+    url: 'https://rickraakt.nl/',
+    lessonsUrl: 'https://rickraakt.nl/indeamateurkunst/muziek/',
+    logo: 'partners/rick.svg',
+    logoWidth: 183,
+    logoHeight: 60,
+    intro:
+      'RICK brengt kunst en cultuur naar het onderwijs en de samenleving, en geeft amateurtalent een podium om te stralen en te groeien. Er zijn muziekcursussen voor elke leeftijd en elk niveau, individueel en in een groep.',
+    highlights: [
+      'Bands en ensembles voor beginners en gevorderden',
+      'Cursussen dirigeren, dj’en, muziekproductie en songwriting',
+      'Leslocaties in de hele regio, ook in Stramproy',
+    ],
+    address: 'Wilhelminasingel 12, Weert',
+    addressNote: '',
+  },
+  {
+    id: 'eci-cultuurfabriek',
+    name: 'ECI Cultuurfabriek',
+    place: 'Roermond',
+    url: 'https://ecicultuurfabriek.nl/',
+    lessonsUrl: 'https://ecicultuurfabriek.nl/cursusoverzicht/muziek/',
+    logo: 'partners/eci-cultuurfabriek.svg',
+    logoWidth: 456,
+    logoHeight: 475,
+    intro:
+      'De ECI Cultuurfabriek is dé plek in Roermond waar cultuur samenkomt: film, muziek, theater, exposities en een breed cursusaanbod onder één dak.',
+    highlights: [
+      'Cursussen voor onder andere blaasinstrumenten, toetsen, gitaar, slagwerk en zang',
+      'Eigen cursusaanbod voor jazz en ensembles',
+      'ECI Jazz Sessions: jammen en luisteren naar live jazz',
+    ],
+    address: 'ECI 13, 6041 MA Roermond',
+    addressNote: '',
+  },
+  {
+    id: 'co-de-cultuurontwikkelaar',
+    name: 'Co de Cultuurontwikkelaar',
+    place: 'Venlo',
+    url: 'https://www.cultuurontwikkelaar.nl/',
+    lessonsUrl: 'https://www.cultuurontwikkelaar.nl/cursussen-workshops/muziek/',
+    logo: 'partners/co-de-cultuurontwikkelaar.svg',
+    logoWidth: 677,
+    logoHeight: 318,
+    intro:
+      'Co de Cultuurontwikkelaar biedt cursussen, workshops en projecten in muziek, dans en beeldende kunst. Naast de muzieklessen organiseert Co regelmatig optredens en kun je meedoen aan concoursen, concerten en projecten.',
+    highlights: [
+      'Instrumentles en zang voor jong en oud',
+      'Samenspelen, bijvoorbeeld in het Next Gen Orchestra of met bandcoaching',
+      'Gratis proeflessen (onder voorwaarden)',
+    ],
+    address: 'Het Goltzius, Goltziusstraat 21, 5911 AS Venlo',
+    addressNote: '',
+  },
+] as const;

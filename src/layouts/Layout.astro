@@ -74,6 +74,7 @@ const navLinks = [
   { href: `${base}over/`, label: 'Over Ons' },
   { href: `${base}meespelen/`, label: 'Meespelen' },
   { href: `${base}workshops/`, label: 'Workshops' },
+  { href: `${base}partners/`, label: 'Partners' },
   { href: `${base}blog/`, label: 'Blog' },
   { href: `${base}contact/`, label: 'Contact' },
 ];
@@ -137,7 +138,7 @@ const isActive = (href: string) => currentPath === href;
             <span class="text-2xl" aria-hidden="true">🎺</span>
             <span class="text-xl font-bold text-midnight font-display">Bigband Survival</span>
           </a>
-          <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium">
             {navLinks.map((link) => (
               <a
                 href={link.href}
@@ -149,7 +150,7 @@ const isActive = (href: string) => currentPath === href;
           </div>
           <!-- Mobile menu button -->
           <button
-            class="md:hidden text-2xl"
+            class="lg:hidden text-2xl"
             id="mobile-menu-btn"
             aria-label="Menu openen"
             aria-expanded="false"
@@ -157,7 +158,7 @@ const isActive = (href: string) => currentPath === href;
           >☰</button>
         </div>
         <!-- Mobile menu -->
-        <div class="md:hidden hidden pt-4 pb-2" id="mobile-menu">
+        <div class="lg:hidden hidden pt-4 pb-2" id="mobile-menu">
           <div class="flex flex-col gap-4">
             {navLinks.map((link) => (
               <a href={link.href} class:list={['hover:text-brass', isActive(link.href) ? 'text-brass' : 'text-charcoal']} aria-current={isActive(link.href) ? 'page' : undefined}>{link.label}</a>
@@ -187,6 +188,7 @@ const isActive = (href: string) => currentPath === href;
               <li><a href={`${base}meespelen/`}>Meespelen</a></li>
               <li><a href={`${base}aanmelden/`}>Doorstart 2027: aanmelden</a></li>
               <li><a href={`${base}workshops/`}>Workshops</a></li>
+              <li><a href={`${base}partners/`}>Partners</a></li>
               <li><a href={`${base}blog/`}>Blog</a></li>
               <li><a href={`${base}contact/`}>Contact</a></li>
             </ul>
