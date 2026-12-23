@@ -26,7 +26,7 @@ export const SITE = {
   profiles: [] as string[],
   /** GoatCounter site code (the part before .goatcounter.com). Empty means no statistics. */
   analytics: {
-    goatcounter: '',
+    goatcounter: 'bigbandsurvival',
   },
   /** Path (relative to base) of the default social sharing image. */
   ogImage: 'og-image.png',
