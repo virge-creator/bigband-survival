@@ -1,13 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { PARTNERS } from '../site.config';
+import { PARTNERS, SPONSORS } from '../site.config';
 const baseRaw = import.meta.env.BASE_URL;
 const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
 ---
 
 <Layout
-  title="Partners"
-  description="De muziekscholen die meedoen met Bigband Survival: CultuurPerron (Thorn), RICK (Weert), ECI Cultuurfabriek (Roermond) en Co de Cultuurontwikkelaar (Venlo)."
+  title="Partners en sponsor"
+  description="De partners van Bigband Survival: muziekscholen CultuurPerron, RICK, ECI Cultuurfabriek en Co de Cultuurontwikkelaar, met steun van sponsor SLIM."
 >
 
   <!-- Hero -->
@@ -63,6 +63,40 @@ const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
                 {new URL(partner.url).hostname.replace('www.', '')}<span class="sr-only"> (opent in nieuw tabblad)</span>
               </a>
             </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- Sponsor -->
+  <section class="section-cream py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-10">Onze sponsor</h2>
+      {SPONSORS.map((sponsor) => (
+        <article id={sponsor.id} class="partner card grid md:grid-cols-[20rem_1fr] overflow-hidden">
+          <a
+            href={sponsor.url}
+            target="_blank"
+            rel="noopener"
+            class="flex items-center justify-center p-10 border-b md:border-b-0 md:border-r border-gray-100"
+          >
+            <img
+              src={`${base}${sponsor.logo}`}
+              alt={`${sponsor.name} (opent in nieuw tabblad)`}
+              width={sponsor.logoWidth}
+              height={sponsor.logoHeight}
+              loading="lazy"
+              class="w-52 h-48 object-contain"
+            />
+          </a>
+          <div class="p-8 md:p-10 self-center">
+            <h3 class="text-2xl sm:text-3xl font-bold mb-1">{sponsor.name}</h3>
+            <p class="text-gray-600 font-medium mb-4">{sponsor.fullName}</p>
+            <p class="text-gray-600 mb-5">{sponsor.intro}</p>
+            <a href={sponsor.url} target="_blank" rel="noopener" class="font-medium text-midnight underline underline-offset-4 decoration-brass hover:decoration-2">
+              {new URL(sponsor.url).hostname.replace('www.', '')}<span class="sr-only"> (opent in nieuw tabblad)</span>
+            </a>
           </div>
         </article>
       ))}

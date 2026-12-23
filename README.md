@@ -29,6 +29,7 @@ Alle site-instellingen staan in `src/site.config.ts`:
 - `profiles`: openbare profielen (Facebook, Instagram, YouTube) voor `sameAs` in de structured data.
 - `analytics.goatcounter`: sitecode van GoatCounter. Leeg betekent geen statistieken; de privacyverklaring past zich aan.
 - `PARTNERS`: de deelnemende muziekscholen (tekst, links en logo) voor de partnerpagina en de homepage.
+- `SPONSORS`: sponsors, onder de muziekscholen op de partnerpagina.
 - `INSTRUMENT_GROUPS`: de instrumentenlijst van het aanmeldformulier.
 
 De publieke URL staat ook in `astro.config.mjs` (`site`), `public/robots.txt` en

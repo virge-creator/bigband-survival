@@ -206,7 +206,25 @@ nav a:hover::after {
   width: 100%;
 }
 
+/* Submenu: opens on hover, or with the toggle button for keyboard and touch */
+.nav-submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -1.25rem;
+  padding-top: 0.75rem;
+}
+
+.nav-group:hover .nav-submenu,
+.nav-toggle[aria-expanded='true'] + .nav-submenu {
+  display: block;
+}
+
 /* Footer */
+footer :is(h3, h4) {
+  color: white;
+}
+
 footer {
   background: var(--color-midnight);
   color: rgba(255, 255, 255, 0.8);

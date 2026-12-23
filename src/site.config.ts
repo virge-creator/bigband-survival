@@ -173,3 +173,18 @@ export const PARTNERS = [
     addressNote: '',
   },
 ] as const;
+
+/** Sponsors, shown below the music schools on the partner page. */
+export const SPONSORS = [
+  {
+    id: 'slim',
+    name: 'SLIM',
+    fullName: 'Stichting Limburg Geïmproviseerde Muziek',
+    url: 'https://slimjazz.nl/',
+    logo: 'partners/slim.png',
+    logoWidth: 400,
+    logoHeight: 464,
+    intro:
+      'SLIM maakt geïmproviseerde muziek in Limburg mogelijk. De stichting ondersteunt podia, concerten en jong talent, en brengt muzikanten, muziekscholen en publiek bij elkaar.',
+  },
+] as const;
