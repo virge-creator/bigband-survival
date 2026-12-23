@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Waarom samenspelen belangrijker is dan alleen oefenen"
+seoTitle: "Samenspelen of alleen oefenen?"
 description: "Muziek maken met anderen leert je meer dan thuis oefenen alleen. Ontdek waarom ensemble-ervaring essentieel is voor jonge muzikanten."
 date: 2026-03-31
 tags: ["Muziekonderwijs", "Samenspelen", "Tips"]

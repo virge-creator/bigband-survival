@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/playfair-display';
 import '../styles/global.css'
 import { SITE } from '../site.config';
 
@@ -42,9 +44,13 @@ const ogImage = image
 
 const organizationLd = {
   '@context': 'https://schema.org',
-  '@type': 'MusicGroup',
+  '@type': ['MusicGroup', 'Organization'],
+  '@id': `${SITE.url}#organization`,
   name: SITE.name,
+  legalName: SITE.organization.legalName || undefined,
   url: SITE.url,
+  logo: new URL('apple-touch-icon.png', SITE.url).href,
+  sameAs: SITE.profiles.length > 0 ? SITE.profiles : undefined,
   email: SITE.email,
   description: SITE.description,
   genre: ['Jazz', 'Swing', 'Funk', 'Latin', 'Pop'],
@@ -119,13 +125,11 @@ const isActive = (href: string) => currentPath === href;
     <link rel="icon" href={`${base}favicon.ico`} sizes="32x32" />
     <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-
     <!-- Structured data -->
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    {SITE.analytics.goatcounter && (
+      <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${SITE.analytics.goatcounter}.goatcounter.com/count`}></script>
+    )}
   </head>
   <body class="flex flex-col min-h-screen">
     <a href="#main" class="skip-link">Naar de inhoud</a>
@@ -191,6 +195,7 @@ const isActive = (href: string) => currentPath === href;
               <li><a href={`${base}partners/`}>Partners</a></li>
               <li><a href={`${base}blog/`}>Blog</a></li>
               <li><a href={`${base}contact/`}>Contact</a></li>
+              <li><a href={`${base}privacy/`}>Privacyverklaring</a></li>
             </ul>
           </div>
           <div>
@@ -206,6 +211,9 @@ const isActive = (href: string) => currentPath === href;
         </div>
         <div class="border-t border-white/20 pt-8 text-center text-sm opacity-60">
           <p>© {new Date().getFullYear()} Bigband Survival. Met passie voor muziek 🎵</p>
+          {SITE.organization.legalName && (
+            <p>{SITE.organization.legalName}{SITE.organization.kvk && `, KvK ${SITE.organization.kvk}`}</p>
+          )}
         </div>
       </div>
     </footer>

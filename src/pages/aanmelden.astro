@@ -7,7 +7,7 @@ const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
 
 const title = 'Doorstart 2027: meld je aan';
 const description =
-  'Bigband Survival gaat in het derde kwartaal van 2027 weer van start. Oud-leden en nieuwe muzikanten uit Midden-Limburg: meld je aan en sluit je aan bij onze WhatsApp-groep en Discord.';
+  'Meld je aan voor de doorstart van Bigband Survival in het derde kwartaal van 2027, voor oud-leden en nieuwe muzikanten uit Midden-Limburg.';
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -15,10 +15,26 @@ const faqLd = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'Is er een jeugdbigband in Midden-Limburg?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ja, Bigband Survival is een projectorkest voor muzikanten van 12 tot 25 jaar uit Midden-Limburg. We spelen swing, funk, latin en pop, en starten in het derde kwartaal van 2027.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'Wanneer start Bigband Survival weer?',
       acceptedAnswer: {
         '@type': 'Answer',
         text: 'We willen het projectorkest in het derde kwartaal van 2027 weer draaiend hebben. Zodra de bezetting rond is, plannen we de eerste repetitie.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Wat kost meespelen en waar repeteren we?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Dat is nog niet bekend. We kijken eerst of er genoeg aanmeldingen zijn. Daarna bepalen we de locatie en de kosten, en laten we het iedereen op de lijst weten.',
       },
     },
     {
@@ -241,7 +257,9 @@ const formAction = `https://formspree.io/f/${SITE.forms.aanmelden}`;
 
             <p id="form-status" class="text-sm text-gray-600 hidden" role="status" aria-live="polite"></p>
             <p class="text-xs text-gray-500">
-              We gebruiken je gegevens alleen voor Bigband Survival en delen ze niet met anderen.
+              We gebruiken je gegevens alleen voor Bigband Survival. Lees de
+              <a href={`${base}privacy/`} class="underline">privacyverklaring</a>. Ben je jonger dan 16?
+              Vraag dan eerst toestemming aan een ouder of verzorger.
             </p>
           </form>
         </div>
@@ -296,10 +314,22 @@ const formAction = `https://formspree.io/f/${SITE.forms.aanmelden}`;
       <h2 class="text-3xl font-bold mb-12 text-center">Veelgestelde vragen</h2>
       <div class="space-y-6">
         <div class="bg-white rounded-xl p-6 card">
+          <h3 class="font-bold mb-2">Is er een jeugdbigband in Midden-Limburg?</h3>
+          <p class="text-gray-600">
+            Ja, Bigband Survival is een projectorkest voor muzikanten van 12 tot 25 jaar uit Midden-Limburg. We spelen swing, funk, latin en pop, en starten in het derde kwartaal van 2027.
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 card">
           <h3 class="font-bold mb-2">Wanneer start Bigband Survival weer?</h3>
           <p class="text-gray-600">
             We willen het projectorkest in het derde kwartaal van 2027 weer draaiend hebben.
             Zodra de bezetting rond is, plannen we de eerste repetitie.
+          </p>
+        </div>
+        <div class="bg-white rounded-xl p-6 card">
+          <h3 class="font-bold mb-2">Wat kost meespelen en waar repeteren we?</h3>
+          <p class="text-gray-600">
+            Dat is nog niet bekend. We kijken eerst of er genoeg aanmeldingen zijn. Daarna bepalen we de locatie en de kosten, en laten we het iedereen op de lijst weten.
           </p>
         </div>
         <div class="bg-white rounded-xl p-6 card">

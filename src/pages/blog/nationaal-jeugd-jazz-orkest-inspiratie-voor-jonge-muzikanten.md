@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Het Nationaal Jeugd Jazz Orkest: Inspiratie voor jonge muzikanten"
+seoTitle: "Nationaal Jeugd Jazz Orkest: inspiratie"
 description: "Hoe het NJJO jonge jazztalenten klaarstoomt voor de toekomst en wat jij daarvan kunt leren"
 date: 2026-04-07
 tags: ["jazz", "bigband", "jeugd", "inspiratie", "NJJO"]

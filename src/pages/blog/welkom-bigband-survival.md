@@ -29,7 +29,7 @@ Bij Bigband Survival draait alles om:
 
 We starten binnenkort met ons eerste project! Houd deze blog en onze social media kanalen in de gaten voor de aankondiging.
 
-In de tussentijd: heb je interesse om mee te spelen? [Neem contact met ons op](/bigband-survival/contact/) voor een vrijblijvend gesprek.
+In de tussentijd: heb je interesse om mee te spelen? [Neem contact met ons op](/contact/) voor een vrijblijvend gesprek.
 
 ## Tot snel! 🎷
 

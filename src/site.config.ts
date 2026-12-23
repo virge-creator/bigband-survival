@@ -17,6 +17,17 @@ export const SITE = {
     region: 'Limburg',
     country: 'NL',
   },
+  /** Legal entity behind the band. Shown in the footer and privacy statement once filled in. */
+  organization: {
+    legalName: '',
+    kvk: '',
+  },
+  /** Public profile URLs (Facebook, Instagram, YouTube), used as sameAs in the structured data. */
+  profiles: [] as string[],
+  /** GoatCounter site code (the part before .goatcounter.com). Empty means no statistics. */
+  analytics: {
+    goatcounter: '',
+  },
   /** Path (relative to base) of the default social sharing image. */
   ogImage: 'og-image.png',
   /**

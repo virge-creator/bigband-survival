@@ -1,10 +1,13 @@
 ---
 import Layout from './Layout.astro';
 import { SITE } from '../site.config';
+import { getPosts } from '../blog';
 
 const { frontmatter } = Astro.props;
 const baseRaw = import.meta.env.BASE_URL;
 const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
+
+const otherPosts = getPosts().filter((post) => post.title !== frontmatter.title).slice(0, 3);
 
 const published = new Date(frontmatter.date);
 const publishedIso = published.toISOString();
@@ -36,7 +39,7 @@ const breadcrumbLd = {
 ---
 
 <Layout
-  title={frontmatter.title}
+  title={frontmatter.seoTitle ?? frontmatter.title}
   description={frontmatter.description}
   type="article"
   publishedTime={publishedIso}
@@ -80,6 +83,18 @@ const breadcrumbLd = {
             ))}
           </div>
         </div>
+      )}
+
+      <!-- Related posts -->
+      {otherPosts.length > 0 && (
+        <nav class="mt-12" aria-labelledby="lees-ook">
+          <h2 id="lees-ook" class="text-2xl font-bold mb-4">Lees ook</h2>
+          <ul class="space-y-3">
+            {otherPosts.map((post) => (
+              <li><a href={`${base}blog/${post.slug}/`} class="font-medium text-midnight underline underline-offset-4 decoration-brass hover:decoration-2">{post.title}</a></li>
+            ))}
+          </ul>
+        </nav>
       )}
 
       <!-- CTA -->

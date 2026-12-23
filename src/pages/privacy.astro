@@ -1,0 +1,82 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../site.config';
+const baseRaw = import.meta.env.BASE_URL;
+const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
+---
+
+<Layout
+  title="Privacyverklaring"
+  description="Welke gegevens Bigband Survival vraagt bij aanmelding en contact, waarvoor we ze gebruiken, wie ze ziet en hoe je ze laat aanpassen of verwijderen."
+>
+  <article class="py-16">
+    <div class="max-w-3xl mx-auto px-6">
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">Privacyverklaring</h1>
+      <p class="text-xl text-gray-600 mb-8">
+        We vragen alleen wat we nodig hebben om je te kunnen bereiken en de band samen te stellen.
+      </p>
+
+      <div class="blog-content">
+        <h2>Wie is verantwoordelijk?</h2>
+        <p>
+          {SITE.organization.legalName || SITE.name}, {SITE.address.street}, {SITE.address.city}{SITE.organization.kvk && `, KvK ${SITE.organization.kvk}`}.
+          Vragen over je gegevens? Mail naar <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+        </p>
+
+        <h2>Welke gegevens vragen we?</h2>
+        <ul>
+          <li><strong>Aanmelden:</strong> je naam, e-mailadres, telefoonnummer en instrument, en als je dat wilt je niveau. Ook geef je aan of je in de WhatsApp-groep en op Discord wilt.</li>
+          <li><strong>Contactformulier:</strong> je naam, e-mailadres, onderwerp en bericht, en als je dat wilt je instrument.</li>
+        </ul>
+
+        <h2>Waarvoor gebruiken we ze?</h2>
+        <p>
+          Om contact met je op te nemen, de bezetting samen te stellen en je uit te nodigen voor de
+          WhatsApp-groep en Discord. We verkopen je gegevens niet en gebruiken ze niet voor reclame van anderen.
+        </p>
+
+        <h2>Wie ziet je gegevens?</h2>
+        <ul>
+          <li><strong>De organisatie van Bigband Survival</strong> leest de aanmeldingen en berichten.</li>
+          <li><strong>Formspree</strong> verwerkt de formulieren en stuurt ze door naar onze mailbox bij <strong>Gmail</strong> (Google). Formspree en Google zijn Amerikaanse bedrijven; je gegevens kunnen dus buiten de EU worden verwerkt.</li>
+          <li><strong>Andere leden</strong> zien je telefoonnummer en profielnaam als je in de WhatsApp-groep zit, en je gebruikersnaam op Discord. Meedoen aan die groepen is niet verplicht: je kunt ze op het aanmeldformulier uitzetten.</li>
+          <li><strong>GitHub</strong> host deze website en kan daarbij je IP-adres vastleggen voor de beveiliging.</li>
+        </ul>
+
+        <h2>Hoe lang bewaren we ze?</h2>
+        <p>
+          Zolang je meedoet of op de lijst staat voor de doorstart. Wil je niet meer meedoen? Laat het weten,
+          dan verwijderen we je gegevens. Berichten uit het contactformulier verwijderen we uiterlijk een jaar
+          nadat je vraag is afgehandeld.
+        </p>
+
+        <h2>Ben je jonger dan 16?</h2>
+        <p>
+          Vraag dan een ouder of verzorger om toestemming voordat je je aanmeldt. Ouders en verzorgers kunnen
+          ons altijd mailen met vragen, of om gegevens in te zien of te laten verwijderen.
+        </p>
+
+        <h2>Cookies en statistieken</h2>
+        {SITE.analytics.goatcounter ? (
+          <p>
+            Deze website plaatst geen cookies. We tellen bezoeken met GoatCounter, een dienst die werkt zonder
+            cookies en zonder je op andere websites te volgen.
+          </p>
+        ) : (
+          <p>Deze website plaatst geen cookies en houdt geen bezoekersstatistieken bij.</p>
+        )}
+
+        <h2>Je rechten</h2>
+        <p>
+          Je mag je gegevens inzien, laten aanpassen of laten verwijderen, en je toestemming intrekken. Mail
+          naar <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. Kom je er met ons niet uit, dan kun je een klacht indienen bij de
+          <a href="https://autoriteitpersoonsgegevens.nl/" rel="noopener" target="_blank">Autoriteit Persoonsgegevens</a>.
+        </p>
+
+        <p><em>Laatst gewijzigd: 23 december 2026.</em></p>
+      </div>
+
+      <a href={`${base}aanmelden/`} class="btn-primary mt-4">Naar het aanmeldformulier</a>
+    </div>
+  </article>
+</Layout>

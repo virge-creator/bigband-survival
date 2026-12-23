@@ -25,6 +25,9 @@ Alle site-instellingen staan in `src/site.config.ts`:
   `YOUR_FORM_ID` staat, versturen de formulieren niets.
 - `community.whatsapp` en `community.discord`: uitnodigingslinks. Zodra ze ingevuld
   zijn, verschijnen ze op de aanmeldpagina.
+- `organization`: rechtsvorm/naam en KvK-nummer. Ingevuld verschijnen ze in de footer en privacyverklaring.
+- `profiles`: openbare profielen (Facebook, Instagram, YouTube) voor `sameAs` in de structured data.
+- `analytics.goatcounter`: sitecode van GoatCounter. Leeg betekent geen statistieken; de privacyverklaring past zich aan.
 - `PARTNERS`: de deelnemende muziekscholen (tekst, links en logo) voor de partnerpagina en de homepage.
 - `INSTRUMENT_GROUPS`: de instrumentenlijst van het aanmeldformulier.
 
@@ -46,6 +49,7 @@ src/
 │   ├── workshops.astro
 │   ├── partners.astro    # deelnemende muziekscholen
 │   ├── contact.astro
+│   ├── privacy.astro
 │   └── blog/             # index + markdown posts
 ├── site.config.ts
 └── styles/global.css
@@ -64,7 +68,8 @@ public/
   BreadcrumbList; de aanmeldpagina FAQPage en Event).
 - `@astrojs/sitemap` genereert `sitemap-index.xml` bij elke build; `robots.txt` verwijst ernaar.
 - Nieuwe blogposts: voeg een `.md`-bestand toe in `src/pages/blog/` met `title`,
-  `description`, `date` en `tags` in de frontmatter. Begin de tekst niet met een
+  `description`, `date` en `tags` in de frontmatter, en een korte `seoTitle` als de titel
+  langer is dan zo'n 40 tekens. Begin de tekst niet met een
   `# kop`, de layout zet de titel al als H1.
 
 ## Deploy

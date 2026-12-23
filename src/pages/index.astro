@@ -1,14 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { PARTNERS } from '../site.config';
+import { getPosts } from '../blog';
 const baseRaw = import.meta.env.BASE_URL;
 const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
+const [latestPost] = getPosts();
 ---
 
 <Layout
-  title="Bigband Survival | Projectorkest voor jonge muzikanten in Midden-Limburg"
+  title="Bigband Survival | Projectorkest Midden-Limburg"
   titleIsFull
-  description="Bigband Survival is het projectorkest waar muziekschoolleerlingen en jonge muzikanten uit Midden-Limburg de bigband ontdekken. Swing, funk, latin en pop. Doorstart in 2027: meld je aan!"
+  description="Meld je aan voor Bigband Survival, het projectorkest voor jonge muzikanten in Midden-Limburg. Swing, funk, latin en pop. Doorstart in 2027."
 >
   
   <!-- Hero Section -->
@@ -163,6 +165,19 @@ const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
       </ul>
     </div>
   </section>
+
+  <!-- Latest blog post -->
+  {latestPost && (
+    <section class="pb-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="bg-cream rounded-2xl p-8 md:p-10">
+          <h2 class="text-2xl font-bold mb-4">Nieuwste op de blog</h2>
+          <a href={`${base}blog/${latestPost.slug}/`} class="text-lg font-medium text-midnight underline underline-offset-4 decoration-brass hover:decoration-2">{latestPost.title}</a>
+          <p class="text-gray-600 mt-2">{latestPost.description}</p>
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- CTA Section -->
   <section class="section-dark py-20">

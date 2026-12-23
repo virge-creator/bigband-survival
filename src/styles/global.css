@@ -11,8 +11,8 @@
   --color-warm-white: #fdfcf7;
   --color-charcoal: #2d2d2d;
   
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display Variable', Georgia, serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, sans-serif;
 }
 
 html {

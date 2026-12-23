@@ -4,7 +4,7 @@ const baseRaw = import.meta.env.BASE_URL;
 const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
 ---
 
-<Layout title="Meespelen" description="Wil je meespelen bij Bigband Survival? Ontdek hoe je meedoet aan ons projectorkest in Midden-Limburg: instrumenten, niveau, repertoire en kosten.">
+<Layout title="Meespelen" description="Wil je meespelen bij Bigband Survival? Ontdek hoe je meedoet aan ons projectorkest in Midden-Limburg: instrumenten, niveau en repertoire.">
   
   <!-- Hero -->
   <section class="hero py-20">
@@ -52,6 +52,9 @@ const base = baseRaw.endsWith('/') ? baseRaw : baseRaw + '/';
           </p>
         </div>
       </div>
+      <p class="text-center text-gray-600 mt-12">
+        Speel je nu vooral alleen? Lees <a href={`${base}blog/waarom-samenspelen-belangrijker-is-dan-alleen-oefenen/`} class="font-medium text-midnight underline underline-offset-4 decoration-brass hover:decoration-2">waarom samenspelen belangrijker is dan alleen oefenen</a>.
+      </p>
     </div>
   </section>
 
